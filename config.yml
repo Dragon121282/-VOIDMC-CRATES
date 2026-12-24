@@ -1,0 +1,39 @@
+# VoidCrates - VOIDMC
+settings:
+  prefix: "&d&lVOID&5&lCRATES &8»"
+  debug: false
+  save-interval-seconds: 60
+
+gui:
+  main-title: "&5&lVOIDCRATES EDITOR"
+  crate-title: "&5&lCRATE EDITOR"
+  key-title: "&5&lKEY EDITOR"
+  rows: 6
+
+opening:
+  consume-key: true
+  animation: true
+  animation-ticks: 60
+  broadcast-rare-rewards: true
+  rare-reward-weight: 5
+  title:
+    enabled: true
+    fade-in: 5
+    stay: 50
+    fade-out: 5
+
+distribution:
+  title-enabled: true
+  title-duration-ticks: 60
+  drop-overflow-items: true
+
+messages:
+  no-permission: "&cYou don't have permission."
+  player-only: "&cThis command can only be used by a player."
+  crate-created: "&aCrate created: &f%name%"
+  key-created: "&aKey created: &f%name%"
+  given: "&aGave &f%amount%x %item% &ato &f%player%&a."
+  received: "&dYou received &f%amount%x %item%&d!"
+  no-key: "&cYou need the matching key to open this crate."
+  no-rewards: "&cThis crate has no rewards yet."
+  reloaded: "&aVoidCrates configuration reloaded."
