@@ -14,17 +14,16 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Setup Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '21'
-          cache: maven
 
       - name: Build Plugin
-        run: mvn -B clean package
+        run: mvn -B -f VOIDMC-CRATES/pom.xml clean package
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: VoidCrates
-          path: target/*.jar
+          path: VOIDMC-CRATES/target/*.jar
