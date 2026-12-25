@@ -1,0 +1,20 @@
+name: VoidCrates
+version: 1.0.0
+main: com.voidmc.crates.VoidCrates
+api-version: '1.21'
+author: VOIDMC
+description: A standalone crates and keys plugin by VOIDMC.
+
+commands:
+  create:
+    description: VoidCrates administration and player commands
+    aliases: [crates, crate]
+    usage: /create help
+
+permissions:
+  voidcrates.admin:
+    description: Access to VoidCrates editor and administration
+    default: op
+  voidcrates.use:
+    description: Use crates and keys
+    default: true
