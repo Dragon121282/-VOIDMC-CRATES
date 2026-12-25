@@ -1,0 +1,32 @@
+settings:
+  prefix: "&d&lVOID&5&lCRATES &8»"
+
+language: en
+debug: false
+update-checker: true
+
+crates:
+  enable: true
+  max-crates: 100
+
+opening:
+  animation: true
+  animation-duration: 3
+  sound: true
+  particles: true
+
+interaction:
+  right-click: true
+  require-key: true
+
+keys:
+  virtual-keys: true
+  physical-keys: true
+  prevent-drop: true
+
+gui:
+  title: "&d&lVOIDMC CRATES"
+  rows: 6
+
+storage:
+  type: "YAML"
